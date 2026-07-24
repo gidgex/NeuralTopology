@@ -1,0 +1,40 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# --- Build / packaging output ---
+build/
+dist/
+*.exe
+
+# --- LaTeX / build logs (in case any paper is rebuilt here) ---
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.log
+
+# --- Pre-publication / private documents (safety net) ---
+*patent*
+cover_letter*
+grant_proposal*
+referee_response*
+
+# --- IDE / tooling ---
+.claude/
+.idea/
+.vscode/
+
+# --- OS junk ---
+desktop.ini
+Thumbs.db
+.DS_Store
